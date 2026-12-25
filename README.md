@@ -2,7 +2,7 @@
 
 RoBrew on the Nintendo Wii: build your own places, script them in Lua and play them online together with players on the 3DS. Same server, same account, same games.
 
-Current version: **5.7** (build 5700) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
+Current version: **5.7** (build 5701) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
 
 ## Download
 
@@ -21,12 +21,19 @@ Does that not work? Unpack the newest zip over the old files on your SD card.
 
 ## What is new
 
-### 5.7 (build 5700)
+### 5.7
 
-- **A new 3DS Community**: a village by the sea, with a square and fountain, a stage, a cafe, a beach and a pier, a lighthouse you can climb, a windmill, a football field, a playground and a tree house.
-- A crash when you get hurt (the rumble) is fixed.
-- Play and Join always start the game you picked.
-- Players with this version get a server with the new Zombie Attack maps (Dead Town, Old Farm, The Docks, Graveyard).
-- From now on the 3DS and the Wii version get their updates at the same time.
+- Build 5701:
+  - **Forgot your password?** Set a secret question (your pet's name, your favorite food ...) in Settings. On the log-in page "Forgot Password" asks it and lets you pick a new password.
+  - No more being logged out by itself: when the server cannot be reached at the start RoBrew keeps trying, and every console keeps its own log-in (logging in on the Wii signed the 3DS out).
+  - Games with very many Parts: Parts that a script clones or makes are drawn again (they stayed invisible).
+  - Shadows no longer hang in the sky in some games.
+  - The Pinstripe Fedora is no longer back to front.
+- Build 5700:
+  - **A new 3DS Community**: a village by the sea, with a square and fountain, a stage, a cafe, a beach and a pier, a lighthouse you can climb, a windmill, a football field, a playground and a tree house.
+  - A crash when you get hurt (the rumble) is fixed.
+  - Play and Join always start the game you picked.
+  - Players with this version get a server with the new Zombie Attack maps (Dead Town, Old Farm, The Docks, Graveyard).
+  - From now on the 3DS and the Wii version get their updates at the same time.
 
 The folder `apps/robrew` holds the same files as the zip, one by one: the update inside the app uses them.
