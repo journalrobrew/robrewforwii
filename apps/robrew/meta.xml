@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+	<name>RoBrew</name>
+	<coder>Star</coder>
+	<version>5.7</version>
+	<release_date>20261225000000</release_date>
+	<short_description>RoBrew for the Wii</short_description>
+	<long_description>RoBrew 5.7 on the Wii, made by Star. Plays online together with RoBrew on the 3DS: the same server, the same worlds, the same games.
+
+Menus made for a TV: a rail at the left, Home with your friends and Discover on one page, your character beside the item grid, a keyboard for the controller.
+
+Controls: Wii Remote + Nunchuk (point and press A), Classic Controller, or GameCube controller.
+ZL or Wii Remote 1+2 (GameCube: Z+Start) goes between the upper and the lower part of a page. HOME twice quits.</long_description>
+</app>
