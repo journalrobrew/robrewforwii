@@ -2,7 +2,7 @@
 
 RoBrew on the Nintendo Wii: build your own places, script them in Lua and play them online together with players on the 3DS. Same server, same account, same games.
 
-Current version: **5.7** (build 5702) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
+Current version: **5.7** (build 5703) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
 
 ## Download
 
@@ -23,6 +23,7 @@ Does that not work? Unpack the newest zip over the old files on your SD card.
 
 ### 5.7
 
+- Build 5703: **the Christmas Event is easy to find again**: Discover on the 3DS opens on it (it was just out of sight above the first row). Open until 30 December, 23:59 (Dutch time).
 - Build 5702: **things to do in the 3DS Community**
   - Every few minutes something happens for everybody at once: the **Color Floor** on the stage (stand on the right color, ten rounds), a **Coin Rain** on the square and a hidden **Treasure**.
   - **Fishing** at the sea and the pond, with a book of 12 fish. The **Village Run**: through the rings and up the lighthouse, against the clock.
