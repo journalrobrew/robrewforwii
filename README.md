@@ -2,7 +2,7 @@
 
 RoBrew on the Nintendo Wii: build your own places, script them in Lua and play them online together with players on the 3DS. Same server, same account, same games.
 
-Current version: **5.7** (build 5706) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
+Current version: **5.7** (build 5707) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
 
 ## Download
 
@@ -23,6 +23,7 @@ Does that not work? Unpack the newest zip over the old files on your SD card.
 
 ### 5.7
 
+- Build 5707: **made for a TV**: a new menu in games (Resume, Reset and Leave at the left; People, Settings, Report, Help and Invite as tabs), and Friends, a friend, Settings, Updates and the page of a game now fill the whole TV. Everything works with the pointer and with the D-Pad.
 - Build 5706: the same build as on the 3DS (a fix in the 3DS menu).
 - Build 5705: **scripts can hide any player**: everybody in the game has a Character now, `Transparency` works on every part of every player (head, torso, arms, legs), and `RoBrew.HidePlayer(player)` hides a whole player at once. A player who hides in a script is hidden for the others too.
 - Build 5704: **the Christmas Event is always there**: on Home, right under your friends, and first on Discover, also when you are offline or the server does not say so. Open until 30 December, 23:59 (Dutch time).
