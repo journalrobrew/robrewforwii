@@ -2,7 +2,7 @@
 
 RoBrew on the Nintendo Wii: build your own places, script them in Lua and play them online together with players on the 3DS. Same server, same account, same games.
 
-Current version: **5.7** (build 5709) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
+Current version: **5.7** (build 5710) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
 
 ## Download
 
@@ -23,6 +23,7 @@ Does that not work? Unpack the newest zip over the old files on your SD card.
 
 ### 5.7
 
+- Build 5710: **a new look for the whole TV**: the picture of the game you are on fills Home, with its name, Play and Details over it and the rows of games under it; the page of a game, Friends and Settings are see-through too, and everything is drawn a bit bigger.
 - Build 5709: the menu in a game has a new look: see-through over the running game, calmer, with fewer boxes and colours.
 - Build 5708: the menu in a game: the tabs at the top, the players under them over the whole width, and Leave, Reset and Resume in a row at the bottom.
 - Build 5707: **made for a TV**: a new menu in games (Resume, Reset and Leave at the left; People, Settings, Report, Help and Invite as tabs), and Friends, a friend, Settings, Updates and the page of a game now fill the whole TV. Everything works with the pointer and with the D-Pad.
