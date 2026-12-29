@@ -2,7 +2,7 @@
 
 RoBrew on the Nintendo Wii: build your own places, script them in Lua and play them online together with players on the 3DS. Same server, same account, same games.
 
-Current version: **5.7** (build 5712) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
+Current version: **5.7** (build 5713) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
 
 ## Download
 
@@ -23,6 +23,7 @@ Does that not work? Unpack the newest zip over the old files on your SD card.
 
 ### 5.7
 
+- Build 5713: Every page is made for the TV now: Groups, a group, members, Manage, Trades, Find players, Feed, all games, servers, new world, world settings, Avatar, Shop and buying. A More panel, a bar with the buttons, your BrewBux and the time. B is always Back, the D-Pad reaches everything, and a press lands exactly where you point. Messages and notices show up in the menus.
 - Build 5712: New look for profiles, Create, About, Trades, Groups and the Feed on your TV, the tabs of Avatar and Shop fit now, and Donation Plaza is easier to read.
 - Build 5711: New game: Donation Plaza - claim a stand, write on it and give each other BrewBux, with coins, light and your avatars. Moderators: the RoBrew account can make players moderator.
 - Build 5710: **a new look for the whole TV**: the picture of the game you are on fills Home, with its name, Play and Details over it and the rows of games under it; the page of a game, Friends and Settings are see-through too, and everything is drawn a bit bigger.
