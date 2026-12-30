@@ -2,7 +2,7 @@
 
 RoBrew on the Nintendo Wii: build your own places, script them in Lua and play them online together with players on the 3DS. Same server, same account, same games.
 
-Current version: **5.7** (build 5715) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
+Current version: **5.7** (build 5716) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
 
 ## Download
 
@@ -23,6 +23,7 @@ Does that not work? Unpack the newest zip over the old files on your SD card.
 
 ### 5.7
 
+- Build 5716: The RoBrew and Community labels are gone from the pictures of games: who made a game stands under its name.
 - Build 5715: Donation Plaza has its own map now: a round road with 22 wooden stands, lamps, benches, cliffs and a shop where you can buy clothes.
 - Build 5714: New Home and Discover, badges on the game page, Donation Plaza with a new map, new stands and your own donation buttons, a new Daily Brew map, Trail Ranger and Ironwood clothes, server size up to 10 for your own games, and a more reliable animation editor in RoBrew Studio.
 - Build 5713: Every page is made for the TV now: Groups, a group, members, Manage, Trades, Find players, Feed, all games, servers, new world, world settings, Avatar, Shop and buying. A More panel, a bar with the buttons, your BrewBux and the time. B is always Back, the D-Pad reaches everything, and a press lands exactly where you point. Messages and notices show up in the menus.
