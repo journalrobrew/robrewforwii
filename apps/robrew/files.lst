@@ -1,5 +1,5 @@
-RBWII 5714
-17d6888e 16183040 boot.dol
+RBWII 5715
+069f1d63 16178176 boot.dol
 791c9022 3967 icon.png
 299dfcb4 790 meta.xml
 18a581e6 262144 romfs/badges.bin
@@ -342,9 +342,9 @@ b8c6612b 1439572 romfs/mus/miipad.mus
 119202d7 152163 romfs/mus/outro.mus
 0d5de7ff 943080 romfs/mus/seekc.mus
 83d8ee42 170261 romfs/mus/seeke.mus
-dee5b1f7 65536 romfs/plaza/d0.bin
-f4d84242 65536 romfs/plaza/d1.bin
-f28ddc27 65536 romfs/plaza/d2.bin
+d84bfc7b 65536 romfs/plaza/d0.bin
+17ad9b3e 65536 romfs/plaza/d1.bin
+a05de701 65536 romfs/plaza/d2.bin
 58c8f122 341648 romfs/slap/mesh.bin
 4bd57416 288029 romfs/snd/00.raw
 ab2bf2a1 135889 romfs/snd/01.raw
