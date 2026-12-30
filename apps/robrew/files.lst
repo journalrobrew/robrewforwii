@@ -1,5 +1,5 @@
-RBWII 5713
-a3aca6b7 16110144 boot.dol
+RBWII 5714
+17d6888e 16183040 boot.dol
 791c9022 3967 icon.png
 299dfcb4 790 meta.xml
 18a581e6 262144 romfs/badges.bin
@@ -66,9 +66,9 @@ ef8afcdf 4597 romfs/a51/t52.t3x
 45d1b6b9 65536 romfs/cm/d0.bin
 2b4df8bf 65536 romfs/cm/d1.bin
 414b3bb3 65536 romfs/cm/d2.bin
-9f964079 65536 romfs/daily/d0.bin
-1afa270f 65536 romfs/daily/d1.bin
-5a11e7fb 65536 romfs/daily/d2.bin
+e9d759ec 65536 romfs/daily/d0.bin
+acb60a54 65536 romfs/daily/d1.bin
+64bc88c0 65536 romfs/daily/d2.bin
 2753d09c 49125 romfs/dlc/bee/bee_A.t3x
 71899ea6 49125 romfs/dlc/bee/bee_B.t3x
 a5c8d040 49125 romfs/dlc/bee/bee_C.t3x
@@ -342,9 +342,9 @@ b8c6612b 1439572 romfs/mus/miipad.mus
 119202d7 152163 romfs/mus/outro.mus
 0d5de7ff 943080 romfs/mus/seekc.mus
 83d8ee42 170261 romfs/mus/seeke.mus
-2c783512 65536 romfs/plaza/d0.bin
-e6b0a78d 65536 romfs/plaza/d1.bin
-998b61a6 65536 romfs/plaza/d2.bin
+dee5b1f7 65536 romfs/plaza/d0.bin
+f4d84242 65536 romfs/plaza/d1.bin
+f28ddc27 65536 romfs/plaza/d2.bin
 58c8f122 341648 romfs/slap/mesh.bin
 4bd57416 288029 romfs/snd/00.raw
 ab2bf2a1 135889 romfs/snd/01.raw
@@ -411,6 +411,10 @@ cfa5f45a 131072 romfs/tc/12.bin
 d6adbf91 131072 romfs/tc/13.bin
 537de132 131072 romfs/tc/14.bin
 1857495c 131072 romfs/tc/15.bin
+02079eca 131072 romfs/tc/16.bin
+7a7b5393 131072 romfs/tc/17.bin
+32386cd6 131072 romfs/tc/18.bin
+16b50165 131072 romfs/tc/19.bin
 4ad432d3 131072 romfs/tc/2.bin
 97229e5b 131072 romfs/tc/3.bin
 b9416edd 131072 romfs/tc/4.bin
