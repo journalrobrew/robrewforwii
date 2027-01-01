@@ -2,7 +2,7 @@
 
 RoBrew on the Nintendo Wii: build your own places, script them in Lua and play them online together with players on the 3DS. Same server, same account, same games.
 
-Current version: **5.7** (build 5716) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
+Current version: **5.7** (build 5720) - the same build as the [3DS version](https://github.com/journalrobrew/robrewupdate). The Wii version is a **beta**.
 
 ## Download
 
@@ -23,6 +23,7 @@ Does that not work? Unpack the newest zip over the old files on your SD card.
 
 ### 5.7
 
+- Build 5720: Mix bodies: torso, arms and legs from different bodies (Avatar > Body). Clothes follow the Woman, Man and Neutral bodies instead of lying around them like a box. Jumps are equally high at every frame rate. You no longer slide off the side of a truss: pull back to climb down, A to jump off. The Pinstripe Fedora has its stripes. Icons for the PS Vita, DSi and PSP next to names.
 - Build 5716: The RoBrew and Community labels are gone from the pictures of games: who made a game stands under its name.
 - Build 5715: Donation Plaza has its own map now: a round road with 22 wooden stands, lamps, benches, cliffs and a shop where you can buy clothes.
 - Build 5714: New Home and Discover, badges on the game page, Donation Plaza with a new map, new stands and your own donation buttons, a new Daily Brew map, Trail Ranger and Ironwood clothes, server size up to 10 for your own games, and a more reliable animation editor in RoBrew Studio.
